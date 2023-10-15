@@ -23,10 +23,10 @@
 * Line 32: This line clears the `search` state variable by setting it to an empty string, effectively resetting the search input field after the search has been initiated. 
 * Line 35: This returns the jsx of the component.
 * Line 36: This code defines a top-level `div` element with the classes "App" and "scroll-bg."
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 37: This code creates a form element with the class "search-form" and sets an `onSubmit` event handler to call the `getSearch` function when the form is submitted.
+* Line 38: This input element has the class "search-bar" and is used for user input. It displays the value of the `search` state variable and triggers the `updateSearch` function when the user types in it.
+* Line 39 - 41: This button element is used for submitting the form. It has the class "search-button" and displays the text "Search."
+* Line 43: This `div` element with the class "recipes" is likely used to contain and structure a list of recipes or recipe components.
 * Line :
 ```javascript
 1 import './App.css';

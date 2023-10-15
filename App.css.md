@@ -9,25 +9,19 @@
 * Line 12: Makes the "search-form" elements use a flex layout, which is useful for aligning and distributing elements within them.
 * Line 13: Horizontally centers the child elements of the "search-form." It evenly distributes them along the horizontal axis.
 * Line 14: Vertically centers the child elements of the "search-form." It evenly distributes them along the vertical axis, ensuring they are centered within the container. This combination of `justify-content` and `align-items` centers the content both horizontally and vertically within the element.
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 17: This CSS rule targets elements with the class "search-bar."
+* Line 18: Sets the width of the "search-bar" elements to occupy 50% of their parent container's width. This makes the search bar half as wide as its containing element.
+* Line 19: Removes any border from the "search-bar" elements. This effectively eliminates any visible border around the search bar.
+* Line 20: Adds 10 pixels of padding inside the "search-bar" elements. This creates spacing between the text or content and the search bar's edges, providing some visual separation.
+* Line 23: This CSS rule targets elements with the class "search-button."
+* Line 24: Sets the padding of the "search-button" elements to 10 pixels on the top and bottom and 20 pixels on the left and right. This defines the space between the button text or content and its edges.
+* Line 25: Specifies the background color of the "search-button" elements to be a shade of red (#b21f29).
+* Line 26: Sets the text color of the "search-button" elements to white (#fff), making the text appear in white on the red background.
+* Line 27: Removes any border from the "search-button" elements, ensuring that the button has no visible border.
+* Line 30: This CSS rule targets elements with the class "recipes."
+* Line 31: Makes the "recipes" elements use a flex layout, which is useful for aligning and distributing elements within them.
+* Line 32: Horizontally distributes the child elements of the "recipes" to have equal space around them.
+* Line 33: Allows the child elements of "recipes" to wrap onto a new line when they don't fit within the container's width. 
 ```css 
 1 .App{
 2  min-height: 100vh;  

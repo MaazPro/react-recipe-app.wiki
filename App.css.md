@@ -1,14 +1,14 @@
 * Line 1: This CSS rule targets elements with the class "App."
 * Line 2: This property sets the minimum height of elements with the class "App" to occupy at least 100% of the viewport height (100vh). This ensures that the element's height extends to the full height of the browser window, making it useful for creating full-height layouts or containers.
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 4: This CSS rule targets elements with the class "scroll-bg."
+* Line 5: Sets the height of the "scroll-bg" elements to occupy 100% of their parent container's height. This ensures that the background image covers the full vertical height.
+* Line 6: Sets the width of the "scroll-bg" elements to occupy 100% of their parent container's width, making the background image cover the entire horizontal width.
+* Line 7:  Specifies the background image for the "scroll-bg" elements using the specified URL. It points to an image file named "bg-image.jpg" located in a directory one level above the current CSS file's location. The image is used as the background of the element.
+* Line 10: This CSS rule targets elements with the class "search-form."
+* Line 11: Sets the minimum height of the "search-form" elements to occupy at least 10% of the viewport height (10vh). This ensures that the element's height takes up at least 10% of the browser window's vertical space.
+* Line 12: Makes the "search-form" elements use a flex layout, which is useful for aligning and distributing elements within them.
+* Line 13: Horizontally centers the child elements of the "search-form." It evenly distributes them along the horizontal axis.
+* Line 14: Vertically centers the child elements of the "search-form." It evenly distributes them along the vertical axis, ensuring they are centered within the container. This combination of `justify-content` and `align-items` centers the content both horizontally and vertically within the element.
 * Line :
 * Line :
 * Line :

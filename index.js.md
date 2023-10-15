@@ -5,29 +5,7 @@
 * Line 5: This line imports a function or module named "reportWebVitals" from a file named "reportWebVitals.js."
 * Line 7: This line creates a "root" using `ReactDOM.createRoot()`. It defines where the React application should be mounted in the DOM. In this case, it targets the HTML element with the id "root."
 * Line 8 & 10: This line renders the React application within the specified root. It renders the "App" component within the root element.
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 17: This line calls a function named "reportWebVitals." It is typically used to report and measure web performance metrics in a React application. 
 
 ```javascript
 1 import React from 'react';

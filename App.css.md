@@ -1,5 +1,5 @@
-* Line :
-* Line :
+* Line 1: This CSS rule targets elements with the class "App."
+* Line 2: This property sets the minimum height of elements with the class "App" to occupy at least 100% of the viewport height (100vh). This ensures that the element's height extends to the full height of the browser window, making it useful for creating full-height layouts or containers.
 * Line :
 * Line :
 * Line :

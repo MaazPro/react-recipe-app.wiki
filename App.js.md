@@ -1,7 +1,7 @@
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 1: This line imports a CSS file named "App.css," which is used for styling the React application.
+* Line 2: This line imports React and two hooks, `useEffect` and `useState`, from the 'react' library.
+* Line 3: This line imports a component named "Recipe" from a file named "Recipe.js" (or "Recipe.jsx"). 
+* Line 5: This line defines a functional component named "App." 
 * Line :
 * Line :
 * Line :

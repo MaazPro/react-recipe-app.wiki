@@ -1,10 +1,10 @@
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 1: This line imports the React library, allowing you to use React components and features in your code.
+* Line 2: This line imports the ReactDOM library.
+* Line 3: This line imports a CSS file named "index.css," it is used for styling the application.
+* Line 4: This line imports a component named "App" from a file named "App.js". This component is the main entry point for the application.
+* Line 5: This line imports a function or module named "reportWebVitals" from a file named "reportWebVitals.js."
+* Line 7: This line creates a "root" using `ReactDOM.createRoot()`. It defines where the React application should be mounted in the DOM. In this case, it targets the HTML element with the id "root."
+* Line 8 & 10: This line renders the React application within the specified root. It renders the "App" component within the root element.
 * Line :
 * Line :
 * Line :

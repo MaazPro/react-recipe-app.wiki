@@ -22,7 +22,7 @@
 * Line 31: This line updates the state variable `query` with the value of the `search` state variable.
 * Line 32: This line clears the `search` state variable by setting it to an empty string, effectively resetting the search input field after the search has been initiated. 
 * Line 35: This returns the jsx of the component.
-* Line :
+* Line 36: This code defines a top-level `div` element with the classes "App" and "scroll-bg."
 * Line :
 * Line :
 * Line :

@@ -28,6 +28,26 @@
 * Line 39 - 41: This button element is used for submitting the form. It has the class "search-button" and displays the text "Search."
 * Line 43: This `div` element with the class "recipes" is likely used to contain and structure a list of recipes or recipe components.
 * Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
 ```javascript
 1 import './App.css';
 2 import React, {useEffect, useState} from 'react';

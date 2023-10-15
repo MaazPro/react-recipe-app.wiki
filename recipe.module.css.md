@@ -8,23 +8,11 @@
 * Line 8: Sets the background color of the "recipe" elements to white, giving them a white background.
 * Line 9: This property centers the child elements of the "recipe" horizontally within the container.
 * Line 10: Specifies the minimum width of the "recipe" elements to be at least 40% of their parent container's width. This ensures that the elements don't become too narrow, maintaining a reasonable minimum width.
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 13: This CSS rule targets elements with the class "image."
+* Line 14: This property sets the border radius of the "image" elements to create a rounded appearance with a 20% border radius.
+* Line 15: Sets the width of the "image" elements to 150 pixels, specifying their horizontal size.
+* Line 16: Sets the height of the "image" elements to 150 pixels, specifying their vertical size. The second property adds 5 pixels of padding to the bottom of the "image" elements, creating space between the image and the content below it.
+
 ```css 
 1 .recipe{
 2    border-radius: 10px;

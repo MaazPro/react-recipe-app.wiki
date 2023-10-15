@@ -2,26 +2,26 @@
 * Line 2: This line imports React and two hooks, `useEffect` and `useState`, from the 'react' library.
 * Line 3: This line imports a component named "Recipe" from a file named "Recipe.js" (or "Recipe.jsx"). 
 * Line 5: This line defines a functional component named "App." 
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 7: This variable stores the id of the API that is used to fetch data.
+* Line 8: This variable stores the key of the API that is used to fetch data.
+* Line 10: his line initializes a state variable `query` with the initial value of 'veggies' and provides a function `setQuery` to update this state. 
+* Line 11: This code sets up an effect that runs a function `getRecipe` whenever the `query` state changes. The `useEffect` hook is used for managing side effects in React components.
+* Line 12: This line initializes a state variable `recipe` as an empty array and provides a function `setRecipes` to update this state. 
+* Line 13: This line initializes a state variable `search` with an initial value of an empty string and provides a function `setSearch` to update this state.
+* Line 15: This is the url that combines the previously defined 2 variables. This url is used to fetch data from the third party API that is used this application.
+* Line 16: This code defines an asynchronous function named `getRecipe`. Asynchronous functions are used for making asynchronous operations like fetching data from a server, in this respect the API.
+* Line 17: This line sends a request to `exampleReq ` url using the fetch API. The await keyword is used to pause execution until the promise returned by fetch is resolved with the response.
+* Line 18: This line extracts and parses the JSON content from the response using the `json()` method. It's also an asynchronous operation, so `await` is used to wait for the JSON parsing to complete.
+* Line 19: This code updates the state variable `recipes` with the data extracted from the response.
+* Line 20: Prints the result in the console.
+* Line 23: This defines a function named `updateSearch` that takes an event object as a parameter. This function is used to handle changes in an input field.
+* Line 24: This line updates the state variable `search` with the value of the input element that triggered the event. 
+* Line 25: This print the results in the console.
+* Line 29: This code defines a function named `getSearch`, which takes an event object e as a parameter. It's used for handling form submissions.
+* Line 30: This line prevents the default behavior of the form submission, ensuring that the page does not refresh when the form is submitted. 
+* Line 31: This line updates the state variable `query` with the value of the `search` state variable.
+* Line 32: This line clears the `search` state variable by setting it to an empty string, effectively resetting the search input field after the search has been initiated. 
+* Line 35: This returns the jsx of the component.
 * Line :
 * Line :
 * Line :

@@ -1,3 +1,30 @@
+* Line 1: This CSS rule targets elements with the class "recipe."
+* Line 2: This property sets the border radius of the "recipe" elements, rounding their corners with a 10-pixel radius, creating a slightly 
+* Line 3: This property adds a box shadow to the "recipe" elements. It creates a shadow that is 5 pixels below the element, 20 pixels in size, and with a color defined by `rgb(71, 71, 71)`.
+* Line 4: This property adds a 20-pixel margin around the "recipe" elements, creating spacing between these elements and adjacent content.
+* Line 5: This CSS property makes the "recipe" elements use a flex layout, which is useful for aligning and distributing elements within them.
+* Line 6: Sets the flex direction of the "recipe" elements to be in a column, meaning the child elements inside the "recipe" will be stacked vertically.
+* Line 7: This property evenly distributes the child elements within the "recipe" along the vertical axis, creating space around them.
+* Line 8: Sets the background color of the "recipe" elements to white, giving them a white background.
+* Line 9: This property centers the child elements of the "recipe" horizontally within the container.
+* Line 10: Specifies the minimum width of the "recipe" elements to be at least 40% of their parent container's width. This ensures that the elements don't become too narrow, maintaining a reasonable minimum width.
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
 ```css 
 1 .recipe{
 2    border-radius: 10px;

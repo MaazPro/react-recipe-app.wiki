@@ -27,27 +27,11 @@
 * Line 38: This input element has the class "search-bar" and is used for user input. It displays the value of the `search` state variable and triggers the `updateSearch` function when the user types in it.
 * Line 39 - 41: This button element is used for submitting the form. It has the class "search-button" and displays the text "Search."
 * Line 43: This `div` element with the class "recipes" is likely used to contain and structure a list of recipes or recipe components.
+* Line 45 - 53: This is a JavaScript expression(JSX) inside curly braces that maps over an array called `recipe`. It iterates over each item in the array and renders a `Recipe` component for each item.
+* Line 46 - 52: This is the Recipe component. It is rendered for each item in the recipe array. It is passed 5 props they are `key`, `title`, `calories`, `image`, and ingredients to the Recipe component.
 * Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 59: This line exports the "App.js" file.
+
 ```javascript
 1 import './App.css';
 2 import React, {useEffect, useState} from 'react';
